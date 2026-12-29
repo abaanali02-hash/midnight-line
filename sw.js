@@ -1,5 +1,5 @@
 // Offline cache for Midnight Line. Bump VERSION when any file changes so phones pick up the update.
-const VERSION = 'midnight-line-v2';
+const VERSION = 'midnight-line-v3';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './fonts/fonts.css', './fonts/inter.woff2', './fonts/oswald.woff2',
